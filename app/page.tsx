@@ -175,18 +175,18 @@ export default function RestaurantsPage() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute inset-x-4 bottom-0 grid translate-y-1/2 grid-cols-3 gap-4">
-              <div className="rounded-xl bg-white px-6 py-5 text-left shadow-lg">
-                <p className="text-sm font-semibold text-slate-500">Calls tonight</p>
-                <p className="text-4xl font-extrabold text-ink">48</p>
+            <div className="absolute inset-x-2 bottom-0 grid translate-y-1/2 grid-cols-3 gap-2 sm:inset-x-4 sm:gap-4">
+              <div className="rounded-xl bg-white px-3 py-4 text-left shadow-lg sm:px-6 sm:py-5">
+                <p className="text-xs font-semibold text-slate-500 sm:text-sm">Calls tonight</p>
+                <p className="text-2xl font-extrabold text-ink sm:text-4xl">48</p>
               </div>
-              <div className="rounded-xl bg-white px-6 py-5 text-left shadow-lg">
-                <p className="text-sm font-semibold text-slate-500">Answered</p>
-                <p className="text-4xl font-extrabold text-emerald-600">48</p>
+              <div className="rounded-xl bg-white px-3 py-4 text-left shadow-lg sm:px-6 sm:py-5">
+                <p className="text-xs font-semibold text-slate-500 sm:text-sm">Answered</p>
+                <p className="text-2xl font-extrabold text-emerald-600 sm:text-4xl">48</p>
               </div>
-              <div className="rounded-xl bg-[#1446e8] px-6 py-5 text-left text-white shadow-lg">
-                <p className="text-sm font-semibold text-white/70">Orders taken</p>
-                <p className="text-4xl font-extrabold">31</p>
+              <div className="rounded-xl bg-[#1446e8] px-3 py-4 text-left text-white shadow-lg sm:px-6 sm:py-5">
+                <p className="text-xs font-semibold text-white/70 sm:text-sm">Orders taken</p>
+                <p className="text-2xl font-extrabold sm:text-4xl">31</p>
               </div>
             </div>
           </div>
