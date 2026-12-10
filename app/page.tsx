@@ -118,9 +118,16 @@ export default function RestaurantsPage() {
 
           <div className="absolute bottom-[clamp(0.75rem,2vw+1.5vh,2rem)] left-[clamp(0.75rem,2vw+1.5vh,2rem)] z-10 w-[min(90%,650px)] rounded-2xl bg-white/95 p-[clamp(1rem,2.5vw+2vh,2.5rem)] shadow-lg backdrop-blur">
             <h1 className="text-[clamp(1.4rem,3vw+2.5vh,3.75rem)] font-extrabold leading-tight">
-              Never miss an order
-              <br />
-              again.
+              <span className="sm:hidden">
+                Never miss an
+                <br />
+                order again.
+              </span>
+              <span className="hidden sm:inline">
+                Never miss an order
+                <br />
+                again.
+              </span>
             </h1>
             <p className="mt-[clamp(0.6rem,1vw+1vh,1.25rem)] text-[clamp(0.8rem,0.7vw+0.7vh,1rem)] text-slate-700">
               Vaxora answers your restaurant&apos;s phone 24/7, takes the order and
