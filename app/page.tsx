@@ -96,13 +96,13 @@ export default function RestaurantsPage() {
       {/* Hero */}
       <Container>
         <div className="relative overflow-hidden rounded-3xl">
-          <div className="relative aspect-[1000/531] max-h-[680px] w-full">
+          <div className="relative h-[calc(100vh-208px)] min-h-[420px] w-full rounded-3xl">
             <Image
               src="/images/hero-pizza-friends.jpg"
               alt="Friends sharing pizza"
               fill
               priority
-              className="object-cover"
+              className="rounded-3xl object-cover"
             />
 
             <div className="absolute right-3 top-3 flex items-center gap-4 rounded-2xl bg-white/95 px-5 py-4 shadow-lg backdrop-blur sm:right-6 sm:top-6 sm:px-7 sm:py-5">
@@ -116,21 +116,21 @@ export default function RestaurantsPage() {
             </div>
           </div>
 
-          <div className="bg-white p-8 lg:absolute lg:bottom-8 lg:left-8 lg:max-w-[650px] lg:rounded-2xl lg:bg-white/95 lg:p-10 lg:shadow-lg lg:backdrop-blur">
-            <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl md:text-5xl lg:text-6xl">
+          <div className="absolute bottom-[clamp(0.75rem,2vw+1.5vh,2rem)] left-[clamp(0.75rem,2vw+1.5vh,2rem)] z-10 w-[min(90%,650px)] rounded-2xl bg-white/95 p-[clamp(1rem,2.5vw+2vh,2.5rem)] shadow-lg backdrop-blur">
+            <h1 className="text-[clamp(1.4rem,3vw+2.5vh,3.75rem)] font-extrabold leading-tight">
               Never miss an order
               <br />
               again.
             </h1>
-            <p className="mt-5 text-slate-700">
+            <p className="mt-[clamp(0.6rem,1vw+1vh,1.25rem)] text-[clamp(0.8rem,0.7vw+0.7vh,1rem)] text-slate-700">
               Vaxora answers your restaurant&apos;s phone 24/7, takes the order and
               sends it to the kitchen.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <button className="rounded-full bg-[#1446e8] px-5 py-4 text-sm font-semibold text-white hover:bg-[#0f36c0]">
+            <div className="mt-[clamp(0.85rem,1.5vw+1.5vh,2rem)] flex flex-wrap items-center gap-3">
+              <button className="rounded-full bg-[#1446e8] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-white hover:bg-[#0f36c0]">
                 Book a demo
               </button>
-              <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-4 text-sm font-semibold text-ink hover:bg-[#e0a700]">
+              <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-ink hover:bg-[#e0a700]">
                 ▶ Hear our AI
               </button>
             </div>
@@ -281,7 +281,7 @@ export default function RestaurantsPage() {
             {team.map((member) => (
               <div
                 key={member.name}
-                className={`rounded-2xl ${member.bg} p-6 md:flex md:aspect-[5/4] md:flex-col md:justify-start`}
+                className={`flex h-full flex-col rounded-2xl ${member.bg} p-6`}
               >
                 <div className="relative h-28 w-28 shrink-0 sm:h-32 sm:w-32">
                   <Image src={member.avatar} alt={member.name} fill className="object-contain" />

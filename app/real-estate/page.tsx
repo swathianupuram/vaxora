@@ -61,70 +61,72 @@ const roles = [
 export default function RealEstatePage() {
   return (
     <main className="w-full">
-      <Container>
-        <Header badge="Real estate" links={navLinks} />
-      </Container>
+      <div className="sm:flex sm:min-h-screen sm:flex-col">
+        <Container className="sm:shrink-0">
+          <Header badge="Real estate" links={navLinks} />
+        </Container>
 
-      {/* Hero */}
-      <Container>
-        <section className="grid items-center gap-10 md:grid-cols-[4fr_5fr]">
-          <div>
-            <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
-              Every enquiry
-              <br />
-              answered. Every
-              <br />
-              inspection
-              <br />
-              booked.
-            </h1>
-            <p className="mt-4 text-slate-700">
-              Vaxora picks up your listing calls 24/7, qualifies buyers and
-              books them in.
-            </p>
-            <div className="mt-6 flex flex-wrap items-center gap-3">
-              <button className="rounded-full bg-[#1446e8] px-5 py-3 text-sm font-semibold text-white hover:bg-[#0f36c0]">
-                Book a demo
-              </button>
-              <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-3 text-sm font-semibold text-ink hover:bg-[#e0a700]">
-                ▶ Hear our AI
-              </button>
-            </div>
-          </div>
-          <div className="relative">
-            <div className="relative aspect-[1056/1111] max-h-[650px] w-full overflow-hidden rounded-3xl">
-              <Image
-                src="/images/couple-home-sign.jpg"
-                alt="Couple holding a home sign"
-                fill
-                priority
-                className="object-cover"
-              />
-            </div>
-            <div className="absolute -left-4 bottom-0 flex translate-y-[30%] items-center gap-3 rounded-2xl bg-white py-3 pl-7 pr-10 shadow-lg sm:-left-6">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
-                <Check className="h-5 w-5" />
-              </span>
-              <div className="leading-tight">
-                <p className="text-lg font-semibold text-ink">Inspection booked</p>
-                <p className="text-base text-slate-600">Sat 10:30 am · 14 Smith St</p>
+        {/* Hero */}
+        <Container className="sm:flex sm:flex-1 sm:flex-col">
+          <section className="grid items-center gap-10 sm:flex-1 sm:grid-rows-[auto_1fr] sm:items-stretch xl:flex-none xl:grid-rows-none xl:grid-cols-[4fr_5fr] xl:items-center">
+            <div>
+              <h1 className="text-[clamp(1.4rem,3vw+2.5vh,3.75rem)] font-extrabold leading-tight">
+                Every enquiry
+                <br />
+                answered. Every
+                <br />
+                inspection
+                <br />
+                booked.
+              </h1>
+              <p className="mt-4 text-slate-700">
+                Vaxora picks up your listing calls 24/7, qualifies buyers and
+                books them in.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <button className="rounded-full bg-[#1446e8] px-5 py-3 text-sm font-semibold text-white hover:bg-[#0f36c0]">
+                  Book a demo
+                </button>
+                <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-3 text-sm font-semibold text-ink hover:bg-[#e0a700]">
+                  ▶ Hear our AI
+                </button>
               </div>
             </div>
-          </div>
-        </section>
+            <div className="relative">
+              <div className="relative aspect-[1056/1111] max-h-[650px] w-full overflow-hidden rounded-3xl sm:aspect-auto sm:h-full sm:max-h-none xl:h-[calc(100vh-272px)] xl:min-h-[480px]">
+                <Image
+                  src="/images/couple-home-sign.jpg"
+                  alt="Couple holding a home sign"
+                  fill
+                  priority
+                  className="object-cover object-top"
+                />
+              </div>
+              <div className="absolute -left-4 bottom-0 flex translate-y-[30%] items-center gap-3 rounded-2xl bg-white py-3 pl-7 pr-10 shadow-lg sm:-left-6">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700">
+                  <Check className="h-5 w-5" />
+                </span>
+                <div className="leading-tight">
+                  <p className="text-lg font-semibold text-ink">Inspection booked</p>
+                  <p className="text-base text-slate-600">Sat 10:30 am · 14 Smith St</p>
+                </div>
+              </div>
+            </div>
+          </section>
 
-        <div className="mt-16 flex flex-wrap items-center justify-center gap-4 text-sm font-semibold text-slate-700">
-          <span>Works with the tools you already use</span>
-          {integrations.map((name) => (
-            <span
-              key={name}
-              className="rounded-full bg-ink/5 px-4 py-1.5 font-semibold text-ink"
-            >
-              {name}
-            </span>
-          ))}
-        </div>
-      </Container>
+          <div className="mt-16 flex flex-wrap items-center justify-center gap-4 text-sm font-semibold text-slate-700 sm:shrink-0">
+            <span>Works with the tools you already use</span>
+            {integrations.map((name) => (
+              <span
+                key={name}
+                className="rounded-full bg-ink/5 px-4 py-1.5 font-semibold text-ink"
+              >
+                {name}
+              </span>
+            ))}
+          </div>
+        </Container>
+      </div>
 
       {/* Showing one home */}
       <Container className="mt-24">
@@ -143,8 +145,8 @@ export default function RealEstatePage() {
               Vaxora answers, so no lead goes to voicemail.
             </p>
           </div>
-          <div className="relative">
-            <div className="relative aspect-[1262/875] max-h-[560px] w-full overflow-hidden rounded-3xl">
+          <div className="relative pb-16 sm:pb-0">
+            <div className="relative aspect-[4/5] max-h-[560px] w-full overflow-hidden rounded-3xl sm:aspect-[6/5] min-[768px]:max-[820px]:aspect-[1/1] min-[768px]:max-[820px]:max-h-[620px] xl:aspect-[1262/875]">
               <Image
                 src="/images/agent-showing-property.jpg"
                 alt="Agent showing a property"
@@ -152,14 +154,14 @@ export default function RealEstatePage() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute bottom-0 left-4 w-[350px] max-w-[calc(100%-2rem)] translate-y-[25%] rounded-2xl bg-white p-5 shadow-lg sm:left-6 sm:w-[400px] sm:p-6">
+            <div className="absolute bottom-0 left-4 w-[min(80%,360px)] translate-y-[10%] rounded-2xl bg-white p-4 shadow-lg sm:left-6 sm:w-[400px] sm:max-w-[calc(100%-3rem)] sm:translate-y-[45%] sm:p-6 xl:translate-y-[25%]">
               <p className="text-xs font-medium text-slate-600">
                 Answered by Vaxora · 11:42 am
               </p>
-              <p className="mt-4 rounded-xl bg-[#eef2ff] px-4 py-3 text-sm">
+              <p className="mt-3 rounded-xl bg-[#eef2ff] px-3 py-2 text-xs sm:mt-4 sm:px-4 sm:py-3 sm:text-sm">
                 Is the 3-bed on Smith St still available?
               </p>
-              <p className="mt-4 rounded-xl bg-[#1446e8] px-4 py-3 text-sm text-white">
+              <p className="mt-3 rounded-xl bg-[#1446e8] px-3 py-2 text-xs text-white sm:mt-4 sm:px-4 sm:py-3 sm:text-sm">
                 It is. Open home Saturday 10:30. Shall I book you in?
               </p>
             </div>
@@ -171,7 +173,7 @@ export default function RealEstatePage() {
       <section id="how-it-works" className="mt-24 bg-[#eef2ff] py-16">
         <Container>
           <h2 className="text-3xl font-extrabold md:text-4xl">Your 24/7 front desk.</h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {deskFeatures.map((f) => (
               <div key={f.title} className="overflow-hidden rounded-2xl bg-white">
                 <div className="relative aspect-[4/3] w-full">
