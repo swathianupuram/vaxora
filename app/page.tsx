@@ -38,12 +38,12 @@ const features = [
 
 const team = [
   {
-    name: "Ava",
+    name: "Eva",
     role: "AI order taker",
     description: "Takes phone orders and sends them to the kitchen.",
     bg: "bg-[#eef4ff]",
     roleColor: "text-[#1d4ed8]",
-    avatar: "/images/avatar-ava.png",
+    avatar: "/images/avatar-eva-v2.webp",
   },
   {
     name: "Jack",
@@ -51,7 +51,7 @@ const team = [
     description: "Books tables and answers questions about hours and menus.",
     bg: "bg-[#fef8e1]",
     roleColor: "text-[#8a6200]",
-    avatar: "/images/avatar-jack.png",
+    avatar: "/images/avatar-jack-v5.webp",
   },
   {
     name: "Mia",
@@ -59,7 +59,7 @@ const team = [
     description: "Texts regulars with offers to fill quiet nights.",
     bg: "bg-[#e8f7ee]",
     roleColor: "text-[#15803d]",
-    avatar: "/images/avatar-mia.png",
+    avatar: "/images/avatar-mia-v4.webp",
   },
 ];
 
@@ -130,16 +130,24 @@ export default function RestaurantsPage() {
               </span>
             </h1>
             <p className="mt-[clamp(0.6rem,1vw+1vh,1.25rem)] text-[clamp(0.8rem,0.7vw+0.7vh,1rem)] text-slate-700">
-              Vaxora answers your restaurant&apos;s phone 24/7, takes the order and
+              Sparkly answers your restaurant&apos;s phone 24/7, takes the order and
               sends it to the kitchen.
             </p>
             <div className="mt-[clamp(0.85rem,1.5vw+1.5vh,2rem)] flex flex-wrap items-center gap-3">
-              <button className="rounded-full bg-[#1446e8] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-white hover:bg-[#0f36c0]">
+              <a
+                href="https://calendly.com/getvaxora-info/vaxora-demo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full bg-[#1446e8] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-white hover:bg-[#0f36c0]"
+              >
                 Book a demo
-              </button>
-              <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-ink hover:bg-[#e0a700]">
-                ▶ Hear our AI
-              </button>
+              </a>
+              <a
+                href="#pricing"
+                className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-[clamp(0.6rem,0.8vw+0.8vh,1rem)] text-sm font-semibold text-ink hover:bg-[#e0a700]"
+              >
+                ▶ Hear our Sparkly
+              </a>
             </div>
           </div>
         </div>
@@ -169,7 +177,7 @@ export default function RestaurantsPage() {
               time.
             </h2>
             <p className="mt-4 text-slate-700">
-              Friday, 7:30 pm, every pan on the go. Vaxora picks up so your team
+              Friday, 7:30 pm, every pan on the go. Sparkly picks up so your team
               doesn&apos;t have to.
             </p>
           </div>
@@ -266,11 +274,15 @@ export default function RestaurantsPage() {
                 Hear it take an order.
               </h2>
               <div className="mt-6 flex flex-col gap-4">
-                <PlayPill title="Pizza pickup order" duration="0:48" />
-                <PlayPill title="Friday night table booking" duration="0:36" />
+                <a href="#pricing">
+                  <PlayPill title="Pizza pickup order" duration="0:48" />
+                </a>
+                <a href="#pricing">
+                  <PlayPill title="Friday night table booking" duration="0:36" />
+                </a>
               </div>
               <a
-                href="#"
+                href="#pricing"
                 className="mt-6 inline-block font-semibold text-[#1446e8] underline-offset-4 hover:underline"
               >
                 Or call our demo line →
@@ -283,21 +295,27 @@ export default function RestaurantsPage() {
       {/* Meet your new team */}
       <Container className="mt-24">
         <section id="team">
-          <h2 className="text-3xl font-extrabold md:text-4xl">Meet your new team.</h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <h2 className="text-3xl font-extrabold md:text-4xl">Meet Sparkly — your new team.</h2>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-3">
             {team.map((member) => (
               <div
                 key={member.name}
-                className={`flex h-full flex-col rounded-2xl ${member.bg} p-6`}
+                className={`relative min-h-[320px] overflow-hidden rounded-2xl ${member.bg}`}
               >
-                <div className="relative h-28 w-28 shrink-0 sm:h-32 sm:w-32">
-                  <Image src={member.avatar} alt={member.name} fill className="object-contain" />
+                <div className="absolute inset-y-0 left-0 w-[62%]">
+                  <Image
+                    src={member.avatar}
+                    alt={member.name}
+                    fill
+                    className="object-contain object-left"
+                  />
                 </div>
-                <h3 className="mt-4 text-3xl font-extrabold">{member.name}</h3>
-                <p className={`mt-1 text-lg font-semibold ${member.roleColor}`}>
-                  {member.role}
-                </p>
-                <p className="mt-2 text-lg text-slate-600">{member.description}</p>
+                <div className="absolute inset-y-0 right-0 flex w-[44%] flex-col justify-end p-6 text-right">
+                  <h3 className="text-3xl font-extrabold">{member.name}</h3>
+                  <p className={`mt-1 text-lg font-semibold ${member.roleColor}`}>{member.role}</p>
+                  <p className="mt-2 text-lg text-slate-600">{member.description}</p>
+                </div>
               </div>
             ))}
           </div>

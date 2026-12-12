@@ -48,18 +48,31 @@ export default function Header({
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <button className="rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold hover:bg-ink/5">
-            Hear our AI
-          </button>
-          <button className="rounded-full bg-[#1446e8] px-4 py-2 text-sm font-semibold text-white hover:bg-[#0f36c0]">
+          <a
+            href="#pricing"
+            className="rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold hover:bg-ink/5"
+          >
+            Hear our Sparkly
+          </a>
+          <a
+            href="https://calendly.com/getvaxora-info/vaxora-demo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-[#1446e8] px-4 py-2 text-sm font-semibold text-white hover:bg-[#0f36c0]"
+          >
             Book a demo
-          </button>
+          </a>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
-          <button className="rounded-full bg-[#1446e8] px-3.5 py-2 text-sm font-semibold text-white hover:bg-[#0f36c0]">
+          <a
+            href="https://calendly.com/getvaxora-info/vaxora-demo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-[#1446e8] px-3.5 py-2 text-sm font-semibold text-white hover:bg-[#0f36c0]"
+          >
             Book a demo
-          </button>
+          </a>
           <button
             aria-label={open ? "Close menu" : "Open menu"}
             onClick={() => setOpen((v) => !v)}
@@ -85,9 +98,13 @@ export default function Header({
             ))}
           </nav>
           <div className="mt-3 flex items-center gap-3 border-t border-ink/10 pt-3">
-            <button className="flex-1 rounded-full border border-ink/15 px-4 py-2 text-sm font-semibold hover:bg-ink/5">
-              Hear our AI
-            </button>
+            <a
+              href="#pricing"
+              onClick={() => setOpen(false)}
+              className="flex-1 rounded-full border border-ink/15 px-4 py-2 text-center text-sm font-semibold hover:bg-ink/5"
+            >
+              Hear our Sparkly
+            </a>
           </div>
         </div>
       )}

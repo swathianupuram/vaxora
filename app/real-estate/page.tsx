@@ -80,16 +80,24 @@ export default function RealEstatePage() {
                 booked.
               </h1>
               <p className="mt-4 text-slate-700">
-                Vaxora picks up your listing calls 24/7, qualifies buyers and
+                Sparkly picks up your listing calls 24/7, qualifies buyers and
                 books them in.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
-                <button className="rounded-full bg-[#1446e8] px-5 py-3 text-sm font-semibold text-white hover:bg-[#0f36c0]">
+                <a
+                  href="https://calendly.com/getvaxora-info/vaxora-demo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-[#1446e8] px-5 py-3 text-sm font-semibold text-white hover:bg-[#0f36c0]"
+                >
                   Book a demo
-                </button>
-                <button className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-3 text-sm font-semibold text-ink hover:bg-[#e0a700]">
-                  ▶ Hear our AI
-                </button>
+                </a>
+                <a
+                  href="#pricing"
+                  className="flex items-center gap-2 rounded-full bg-[#f5b400] px-5 py-3 text-sm font-semibold text-ink hover:bg-[#e0a700]"
+                >
+                  ▶ Hear our Sparkly
+                </a>
               </div>
             </div>
             <div className="relative">
@@ -142,7 +150,7 @@ export default function RealEstatePage() {
               calling.
             </h2>
             <p className="mt-4 text-slate-600">
-              Vaxora answers, so no lead goes to voicemail.
+              Sparkly answers, so no lead goes to voicemail.
             </p>
           </div>
           <div className="relative pb-16 sm:pb-0">
@@ -199,12 +207,16 @@ export default function RealEstatePage() {
             Hear it book an inspection.
           </h2>
           <div className="mx-auto mt-8 grid max-w-2xl gap-4 md:grid-cols-2">
-            <PlayPill title="Buyer enquiry to inspection" duration="1:05" />
-            <PlayPill title="Vendor appraisal request" duration="0:52" />
+            <a href="#pricing">
+              <PlayPill title="Buyer enquiry to inspection" duration="1:05" />
+            </a>
+            <a href="#pricing">
+              <PlayPill title="Vendor appraisal request" duration="0:52" />
+            </a>
           </div>
           <div className="mt-6 text-center">
             <a
-              href="#"
+              href="#pricing"
               className="font-semibold text-[#1446e8] underline-offset-4 hover:underline"
             >
               Or call our demo line →
